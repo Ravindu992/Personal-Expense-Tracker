@@ -1,7 +1,9 @@
 
 from expense import add_income, add_expense, view_transactions
+from report import monthly_report
 
 
+# Display Main Menu
 def display_menu():
 
     print("\n================================")
@@ -16,6 +18,7 @@ def display_menu():
     print("================================")
 
 
+# Main Program
 def main():
 
     while True:
@@ -38,7 +41,7 @@ def main():
 
         elif choice == "4":
 
-            print("Monthly Report - Coming Soon!")
+            monthly_report()
 
         elif choice == "5":
 
