@@ -1,6 +1,7 @@
 
 from expense import add_income, add_expense, view_transactions
 from report import monthly_report
+from export import export_report
 
 
 # Display Main Menu
@@ -45,7 +46,7 @@ def main():
 
         elif choice == "5":
 
-            print("Export Report - Coming Soon!")
+            export_report()
 
         elif choice == "6":
 
